@@ -168,7 +168,7 @@ Les fichiers `.mqh` dans `Include/` peuvent être importés par n'importe quel E
 ### Méthode 2 : Clone Git
 
 ```bash
-git clone https://github.com/VOTRE_USER/Tuto-MT5-Take-Profit-Automatique.git
+git clone https://github.com/autoea-online/Tuto-MT5-Take-Profit-Automatique.git
 ```
 
 Puis copiez les fichiers comme décrit ci-dessus.
